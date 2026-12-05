@@ -1,4 +1,4 @@
-# VPS-VDS-Panel-y-netim-app
+# VDS panel yonetim uygulaması
 Yapay zeka entegreli sunucu yönetim uygulaması 
 VPS Panel, Linux sunucularını Android telefon üzerinden izlemek ve yönetmek için geliştirilmiş Türkçe bir uygulamadır. Telefon, SSH üzerinden doğrudan sunucuya bağlanır. Böylece ayrı bir yönetim sunucusu kurmaya gerek kalmaz. Ana ekranda birden fazla VPS’in bağlantı durumu, CPU ve RAM kullanımı görülebilir. Her sunucunun ayrıntı ekranında disk ve swap kullanımı da grafiklerle takip edilebilir.
 
